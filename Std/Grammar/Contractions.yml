@@ -4,6 +4,7 @@ extends: substitution
 message: "Use '%s' instead of '%s'."
 level: suggestion
 ignorecase: true
+capitalize: true
 action:
   name: replace
 swap:
@@ -54,8 +55,8 @@ tests:
     input: >
       Do not restart the host. It is not safe, and you cannot undo it.
     want: |
-      1:1:Std.Grammar.Contractions:Use 'don't' instead of 'Do not'.
-      1:26:Std.Grammar.Contractions:Use 'it's' instead of 'It is'.
+      1:1:Std.Grammar.Contractions:Use 'Don't' instead of 'Do not'.
+      1:26:Std.Grammar.Contractions:Use 'It's' instead of 'It is'.
       1:50:Std.Grammar.Contractions:Use 'can't' instead of 'cannot'.
 
   - name: clean

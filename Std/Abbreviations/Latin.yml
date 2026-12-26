@@ -7,6 +7,7 @@ extends: substitution
 message: "Use '%s' instead of '%s'."
 level: suggestion
 ignorecase: true
+capitalize: true
 nonword: true
 action:
   name: replace
